@@ -1,6 +1,6 @@
 # ADR-003: Adoção da Onion Architecture
 
-- **Status:** Aceito
+- **Status:** Substituído por [ADR-006](ADR-006-migracao-para-clean-architecture.md)
 - **Data:** 2026-09-29
 - **Decisores:** 
 
