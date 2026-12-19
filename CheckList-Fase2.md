@@ -8,7 +8,7 @@
 
 - [ ] Aplicar **Clean Code**: nomes claros, simplicidade, coesão
 - [ ] Aplicar **Clean Architecture** ou **Arquitetura Hexagonal** (separação de camadas e direção das dependências)
-- [ ] Registrar a escolha da abordagem arquitetural (ADR)
+- [x] Registrar a escolha da abordagem arquitetural (ADR) ([ADR-006](adr/ADR-006-migracao-para-clean-architecture.md))
 - [ ] Testes automatizados (unitários e/ou integração) cobrindo os **fluxos críticos**
 
 ---
